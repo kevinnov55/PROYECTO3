@@ -1,0 +1,11 @@
+co\edu\poli\proyecto\servicios\ImplOperacionCrud.class
+co\edu\poli\proyecto\servicios\OperacionArchivo.class
+module-info.class
+co\edu\poli\proyecto\model\ProductoTecnologico.class
+co\edu\poli\proyecto\model\EquipoEspacial.class
+co\edu\poli\proyecto\model\Producto.class
+co\edu\poli\proyecto\App.class
+co\edu\poli\proyecto\controlador\FormularioControlador.class
+co\edu\poli\proyecto\model\ProductoAlimenticio.class
+co\edu\poli\proyecto\model\Pedido.class
+co\edu\poli\proyecto\servicios\OperacionCrud.class
